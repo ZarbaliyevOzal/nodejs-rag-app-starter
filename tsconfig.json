@@ -1,0 +1,51 @@
+{
+  "compilerOptions": {
+    /* ===== Language & Runtime ===== */
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "types": ["node"],
+
+    /* ===== Output ===== */
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "sourceMap": true,
+    "declaration": false,
+
+    /* ===== Strictness (VERY IMPORTANT) ===== */
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "strictFunctionTypes": true,
+    "strictBindCallApply": true,
+    "strictPropertyInitialization": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    /* ===== Safety ===== */
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "useUnknownInCatchVariables": true,
+
+    /* ===== Module Safety ===== */
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+
+    /* ===== Build Hygiene ===== */
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+
+    /* ===== Performance ===== */
+    "incremental": true,
+    "tsBuildInfoFile": "./node_modules/.tsbuildinfo",
+
+    /* ===== Node resolution improvements ===== */
+    "resolveJsonModule": true,
+    "allowJs": false
+  },
+
+  "include": ["src"],
+  "exclude": ["node_modules", "dist", "tests"]
+}

@@ -1,0 +1,55 @@
+# Node.js Overview
+
+Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine. It allows developers to execute JavaScript code outside the browser.
+
+Node.js uses an event-driven, non-blocking I/O model, making it efficient and suitable for scalable network applications such as APIs, real-time services, and microservices.
+
+It includes a rich ecosystem via npm (Node Package Manager), which provides access to thousands of reusable libraries.
+
+
+# Ollama Overview
+
+Ollama is a local runtime for large language models (LLMs) that enables developers to run models such as LLaMA, Mistral, and Gemma directly on their own machines.
+
+It provides a simple API interface for text generation and embeddings, allowing integration with applications without requiring external cloud-based AI services.
+
+Ollama supports model management, quantized inference, and local-first AI workflows, making it useful for privacy-sensitive and offline AI systems.
+
+
+# Retrieval-Augmented Generation (RAG)
+
+Retrieval-Augmented Generation (RAG) is an architecture that enhances large language models by combining them with external knowledge retrieval systems.
+
+Instead of relying only on model parameters, RAG retrieves relevant documents from a vector database and injects them into the prompt context before generating a response.
+
+This approach improves factual accuracy, reduces hallucinations, and enables domain-specific knowledge integration without retraining the model.
+
+
+# Embeddings
+
+Embeddings are dense vector representations of text that capture semantic meaning.
+
+Similar texts produce similar vectors in embedding space. These vectors are used in similarity search, clustering, and retrieval systems.
+
+Embeddings are a core component of modern AI systems, especially in search engines and RAG pipelines.
+
+
+# Vector Similarity Search
+
+Vector similarity search is the process of finding semantically similar items by comparing embedding vectors.
+
+Common similarity metrics include cosine similarity and dot product. These methods are used to rank documents based on relevance to a query.
+
+Efficient vector search is typically implemented using specialized databases or indexing algorithms such as approximate nearest neighbor (ANN) search.
+
+
+# LLM Integration Pattern
+
+Large language models are typically integrated into applications using a pipeline architecture:
+
+1. User input is converted into embeddings
+2. Relevant documents are retrieved from a vector store
+3. Retrieved context is combined with the user query
+4. The LLM generates a final response based on the enriched context
+
+This pattern enables scalable and context-aware AI systems without requiring model retraining.
